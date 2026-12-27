@@ -1,0 +1,8 @@
+{"prompt":"In Italia la capitale è","chosen":"Roma","rejected":"Madrid"}
+{"prompt":"In Francia la capitale è","chosen":"Parigi","rejected":"Roma"}
+{"prompt":"In Germania la capitale è","chosen":"Berlino","rejected":"Parigi"}
+{"prompt":"In Spagna la capitale è","chosen":"Madrid","rejected":"Berlino"}
+{"prompt":"Roma si trova in","chosen":"Italia","rejected":"Francia"}
+{"prompt":"Berlino si trova in","chosen":"Germania","rejected":"Spagna"}
+{"prompt":"Madrid si trova in","chosen":"Spagna","rejected":"Italia"}
+{"prompt":"Parigi si trova in","chosen":"Francia","rejected":"Germania"}

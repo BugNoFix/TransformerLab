@@ -1,0 +1,90 @@
+{
+  "file": {
+    "distinct": true,
+    "params": 2304,
+    "unknown": 0,
+    "rows": 10000000,
+    "batch": 512,
+    "source_bytes": 516000000,
+    "ingest_s": 8.494,
+    "cache_bytes": 280000024,
+    "worker_s": 161.475,
+    "steps": 19532,
+    "tokens": 90000000,
+    "rate": 703121,
+    "loss": 1.7908636331558228,
+    "probe": {
+      "token": "a",
+      "prob": 0.9999953508377075
+    },
+    "peak_MiB": 476.3
+  },
+  "repeated": {
+    "rows": 10000000,
+    "batch": 512,
+    "source_bytes": 295000000,
+    "ingest_s": 8.384,
+    "cache_bytes": 190000024,
+    "worker_s": 73.505,
+    "steps": 19532,
+    "tokens": 45000000,
+    "rate": 706265,
+    "loss": 0.12909796833992004,
+    "probe": {
+      "token": "Madrid",
+      "prob": 0.9999743700027466
+    },
+    "peak_MiB": 425.6
+  },
+  "gui": {
+    "rows": 10000000,
+    "params": 2304,
+    "step": 15625,
+    "tokens": 72000000,
+    "vocab": 75,
+    "device": "cpu",
+    "method": "scratch",
+    "optimizer": "adamw",
+    "corpus": {
+      "counts": [
+        8000000,
+        1000000,
+        1000000
+      ],
+      "windows": [
+        8000000,
+        1000000,
+        1000000
+      ],
+      "tokens": [
+        72000000,
+        9000000,
+        9000000
+      ],
+      "unknown": 0,
+      "preference": false,
+      "disk": 280000024
+    },
+    "validation": {
+      "loss": 1.7922267945632935,
+      "measure": 1.7922267945632935,
+      "seen": 9000000
+    },
+    "test": {
+      "loss": 1.7922267573928834,
+      "measure": 1.7922267573928834,
+      "seen": 9000000
+    },
+    "elapsed": 261.991,
+    "resources": {
+      "peak": 558088192,
+      "cpu": 99.2
+    },
+    "probe": {
+      "token": "a",
+      "prob": 0.9999833106994629
+    },
+    "loss": 1.7928167581558228,
+    "status": "completed"
+  }
+}

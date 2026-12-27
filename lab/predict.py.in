@@ -1,0 +1,21 @@
+"""Esempio autonomo incluso nei pacchetti esportati dall'interfaccia."""
+import json
+import sys
+from pathlib import Path
+
+import torch
+from model import Transformer
+from tokenizer import Tokenizer
+
+root=Path(__file__).resolve().parent
+spec=json.loads((root/'model.json').read_text(encoding='utf-8'))
+tok=Tokenizer(spec['tokenizer'])
+model=Transformer(spec['graph'],tok.size)
+model.load_state_dict(torch.load(root/'weights.pt',map_location='cpu',weights_only=True))
+model.eval()
+prompt=' '.join(sys.argv[1:]) or spec['prompt']
+ids=([tok.bos] if tok.special else [])+tok.encode(prompt)
+with torch.no_grad():
+    probs=model(torch.tensor([ids[-model.graph['context']:]]))[0,-1].softmax(-1)
+    for i in probs.argsort(descending=True)[:5]:
+        print(f'{tok.vocab[int(i)]!r:22} {float(probs[i]):.4%}')
